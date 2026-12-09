@@ -9,6 +9,7 @@
   <button onclick="add()">Add (+)</button>
   <!-- TEAM BUTTONS PLACEHOLDER -->
   <button onclick="subtract()">Subtract (-)</button>
+  <button onclick="divide()">Divide (/)</button>
    <button onclick="multiply()">Multiply (*)</button>
   <h3>Result: <span id="res">0</span></h3>
   <script>
@@ -22,6 +23,11 @@
       let a = Number(document.getElementById("num1").value);
       let b = Number(document.getElementById("num2").value);
       document.getElementById("res").innerText = a - b;
+    function divide() {
+      let a = Number(document.getElementById("num1").value);
+      let b = Number(document.getElementById("num2").value);
+      document.getElementById("res").innerText = (b === 0) ? "Cannot divide by 0" : (a
+      / b);
     function multiply() {
       let a = Number(document.getElementById("num1").value);
       let b = Number(document.getElementById("num2").value);
