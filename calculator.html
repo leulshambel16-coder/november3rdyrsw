@@ -1,38 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head><title>Team Calculator - november3rdyrsw</title></head>
-<body>
-  <h2>november3rdyrsw Team Calculator</h2>
-  <input type="number" id="num1" placeholder="First number">
-  <input type="number" id="num2" placeholder="Second number"><br><br>
-  <!-- Abebe: Addition -->
-  <button onclick="add()">Add (+)</button>
-  <!-- TEAM BUTTONS PLACEHOLDER -->
-  <button onclick="subtract()">Subtract (-)</button>
-  <button onclick="divide()">Divide (/)</button>
-   <button onclick="multiply()">Multiply (*)</button>
-  <h3>Result: <span id="res">0</span></h3>
-  <script>
-    function add() {
-      let a = Number(document.getElementById("num1").value);
-      let b = Number(document.getElementById("num2").value);
-      document.getElementById("res").innerText = a + b;
-    }
-    // TEAM FUNCTIONS PLACEHOLDER
-    function subtract() {
-      let a = Number(document.getElementById("num1").value);
-      let b = Number(document.getElementById("num2").value);
-      document.getElementById("res").innerText = a - b;
-    function divide() {
-      let a = Number(document.getElementById("num1").value);
-      let b = Number(document.getElementById("num2").value);
-      document.getElementById("res").innerText = (b === 0) ? "Cannot divide by 0" : (a
-      / b);
-    function multiply() {
-      let a = Number(document.getElementById("num1").value);
-      let b = Number(document.getElementById("num2").value);
-      document.getElementById("res").innerText = a * b;
-    }
-  </script>
-</body>
+  <head>
+    <title>Team Calculator - november3rdyrsw</title>
+    <style>
+      body {
+        display: flex;
+        height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #12da79, rgb(45, 182, 182), rgb(11, 218, 180), #12da79);
+      }
+      .container {
+        display: grid;
+        border: 1px solid white;
+        border-radius: 20px;
+        justify-items: center;
+        gap: 20px;
+        box-shadow: 0px 0px 50px #3335;
+      }
+      .header {
+        padding: 30px;
+        border-radius: 20px 20px 0 0;
+        background: rgba(255, 255, 255, 0.339);
+        width: 350px;
+        text-align: center;
+        color: white;
+        font-weight: bold;
+        font-size: 30px;
+        margin: 0;
+      }
+      .input {
+        width: 330px;
+        padding: 20px;
+        border-radius: 20px;
+        border: none;
+        outline: none;
+        background: #fff9;
+        font-size: 18px;
+        box-shadow: 0px 0px 10px #3333;
+      }
+      .buttons-container {
+        display: flex;
+        justify-content: space-evenly;
+        width: 90%;
+        gap: 5px;
+      }
+      .button {
+        border: none;
+        border-radius: 10px;
+        padding: 10px;
+        background: #fff6;
+        box-shadow: 0px 0px 10px #3333;
+        font-weight: bold;
+        color: white;
+        border: 1px solid transparent;
+      }
+      .button:hover {
+        scale: 1.03;
+      }
+      .button:active {
+        border: 1px solid white;
+      }
+      .result {
+        padding: 30px;
+        border-radius: 0px 0px 20px 20px;
+        background: rgba(255, 255, 255, 0.339);
+        width: 350px;
+        text-align: center;
+        color: white;
+        font-weight: bold;
+        font-size: 30px;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="header">november3rdyrsw Team Calculator</h2>
+      <input type="number" class="input" id="num1" placeholder="First number" />
+      <input type="number" class="input" id="num2" placeholder="Second number" />
+      <div class="buttons-container">
+        <!-- Abebe: Addition -->
+        <button class="button" onclick="add()">Add (+)</button>
+        <!-- TEAM BUTTONS PLACEHOLDER -->
+        <button class="button" onclick="subtract()">Subtract (-)</button>
+        <button class="button" onclick="divide()">Divide (/)</button>
+        <button class="button" onclick="multiply()">Multiply (*)</button>
+      </div>
+      <h3 class="result">Result: <span id="res"></span></h3>
+    </div>
+    <script>
+      function add() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a + b;
+      }
+      // TEAM FUNCTIONS PLACEHOLDER
+      function subtract() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a - b;
+      }
+      function divide() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = b === 0 ? "Cannot divide by 0" : a / b;
+      }
+      function multiply() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a * b;
+      }
+    </script>
+  </body>
 </html>
