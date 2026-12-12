@@ -87,6 +87,7 @@
         <button class="button" onclick="subtract()">Subtract (-)</button>
         <button class="button" onclick="divide()">Divide (/)</button>
         <button class="button" onclick="multiply()">Multiply (*)</button>
+        <button onclick="modulo()">Modulo (%)</button>
       </div>
       <h3 class="result">Result: <span id="res"></span></h3>
     </div>
@@ -111,6 +112,11 @@
         let a = Number(document.getElementById("num1").value);
         let b = Number(document.getElementById("num2").value);
         document.getElementById("res").innerText = a * b;
+      }
+      function modulo() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a % b;
       }
     </script>
   </body>
